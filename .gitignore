@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+data/*
+!data/mask_columns.json
+report/
+*.parquet
+*.sqlite
+*.sqlite-*
+*.db
+*.zip
+*.pth
+catboost_info/
+*.log

@@ -1,0 +1,10 @@
+method,statistic,p_value,datasets_better,p_holm,significant
+Random Sample,0.0,0.001953125,0,0.017578125,True
+CatBoost,1.0,0.00390625,9,0.03125,True
+Extra Trees,1.0,0.00390625,9,0.03125,True
+Bayesian Ridge,2.0,0.005859375,9,0.03515625,True
+Random Forest,2.0,0.005859375,9,0.03515625,True
+KNN,2.0,0.005859375,9,0.03515625,True
+Median,5.0,0.01953125,2,0.05859375,False
+SoftImpute,2.0,0.046875,6,0.09375,False
+Denoising Autoencoder,10.0,0.083984375,9,0.09375,False

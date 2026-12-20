@@ -1,0 +1,1 @@
+{"method": "Bayesian Ridge", "train_size": 50000, "test_size": 1000, "fit_time": 0.6063643999987107, "transform_time": 0.005306300001393538, "total_time": 0.6116707000001043, "status": "ok", "MAE": 237.90193777105185, "RMSE": 570.3802042209168, "NMAE": 0.5305852122669518, "NRMSE": 0.710626343334085}

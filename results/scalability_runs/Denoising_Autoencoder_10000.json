@@ -1,0 +1,1 @@
+{"method": "Denoising Autoencoder", "train_size": 10000, "test_size": 1000, "fit_time": 10.868262799998774, "transform_time": 0.0013184000017645303, "total_time": 10.869581200000539, "status": "ok", "MAE": 232.70805080820014, "RMSE": 557.036547330106, "NMAE": 0.5102372225454831, "NRMSE": 0.6747448196160516}

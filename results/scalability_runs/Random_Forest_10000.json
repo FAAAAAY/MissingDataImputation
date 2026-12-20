@@ -1,0 +1,1 @@
+{"method": "Random Forest", "train_size": 10000, "test_size": 1000, "fit_time": 3.660468000001856, "transform_time": 0.39416930000152206, "total_time": 4.054637300003378, "status": "ok", "MAE": 212.70631333948674, "RMSE": 534.4219383326977, "NMAE": 0.3967022100410065, "NRMSE": 0.639033984974035}

@@ -1,0 +1,11 @@
+dataset,method,train_size,peak_memory_mb,status
+superconductivity,Mean,16000,431.1640625,ok
+superconductivity,Median,16000,464.265625,ok
+superconductivity,Random Sample,16000,438.60546875,ok
+superconductivity,KNN,16000,719.8046875,ok
+superconductivity,Bayesian Ridge,16000,468.01171875,ok
+superconductivity,Random Forest,16000,1270.1328125,ok
+superconductivity,Extra Trees,16000,1243.71875,ok
+superconductivity,CatBoost,16000,798.26171875,ok
+superconductivity,SoftImpute,16000,482.53125,ok
+superconductivity,Denoising Autoencoder,16000,517.15234375,ok

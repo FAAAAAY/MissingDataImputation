@@ -1,0 +1,1 @@
+{"method": "Extra Trees", "train_size": 500, "test_size": 1000, "fit_time": 1.2003748999995878, "transform_time": 0.3867294000010588, "total_time": 1.5871043000006466, "status": "ok", "MAE": 226.1762177142197, "RMSE": 564.262685141183, "NMAE": 0.4682932923970551, "NRMSE": 0.7070497116187336}
